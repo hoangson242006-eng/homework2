@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>My Website</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <!-- Skip link -->
+        <a href="#maincontent" class="skip-link">Skip to Main Content</a>
+
+        <!-- Navigation -->
+        <nav>
+            <img src="logo.png" alt="Site Logo">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="parks.html">Parks</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main content -->
+        <main id="maincontent">
+            <h1>Welcome to My Website</h1>
+
+            <!-- Grid example -->
+            <section class="grid">
+                <div>
+                    <img src="img1.jpg" alt="Image 1">
+                    <p>Text for image 1</p>
+                </div>
+                <div>
+                    <img src="img2.jpg" alt="Image 2">
+                    <p>Text for image 2</p>
+                </div>
+            </section>
+
+            <!-- Flex example -->
+            <section class="flex">
+                <div><img src="img3.jpg" alt="Image 3"></div>
+                <div><img src="img4.jpg" alt="Image 4"></div>
+                <div><img src="img5.jpg" alt="Image 5"></div>
+            </section>
+        </main>
+
+    </body>
+</html>
+
+<style>
+    /* Skip link styles */
+    .skip-link {
+        position: absolute;
+        left: -999px;
+        top: auto;
+        background: #fff;
+        color: #000;
+        padding: 8px;
+        z-index: 100;
+    }
+    .skip-link:focus {
+        left: 10px;
+        top: 10px;
+    }
+
+    /* Commented out li style */
+    /* li {
+        list-style: none;
+    } */
+
+    /* Navigation */
+    nav {
+        display: inline-block;
+        width: 80%;
+    }
+
+    nav img {
+        width: 10%;
+    }
+
+    /* Grid layout */
+    .grid {
+        display: grid;
+        grid-template-columns: 40% 40%;
+        justify-content: space-around;
+        align-items: start;
+        row-gap: 20px;
+    }
+
+    .grid img {
+        width: 100%;
+    }
+
+    /* Flex layout */
+    .flex {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+</style>
